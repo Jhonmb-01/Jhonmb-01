@@ -20,7 +20,9 @@ Hard Skills:
 
 Soft Skills:
 
-- Problem Solving, TeamWork, Communication
+- Problem Solving
+- TeamWork
+- Communication
 
 <div align="center">
   <picture>
