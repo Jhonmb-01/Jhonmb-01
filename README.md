@@ -6,24 +6,6 @@
 
 I aspire to pursue professional internships that allow me to gain real experience in the technology industry and complete my training as a Software Engineer. I am always open in working with new tech stack. Following are my current tech stack.
 
-Hard Skills:
-
-- Languages: Python, JavaScript & C#
-- Database: SQL Server
-- Cloud: AWS
-- Version Control: Git
-- Desing: Figma
-- IDE: VS Code & Visual Studio Community
-- Operating System: Windows
-- Project Management: Scrum
-- Productivity: Notion
-
-Soft Skills:
-
-- Problem Solving
-- TeamWork
-- Communication
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
