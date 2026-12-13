@@ -4,8 +4,6 @@
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Welcome+to+my+GitHub+Profile;I'm+a+Software+Engineer+Student;I+Always+Want+to+Learn+New+Things&center=true&width=500&height=50"></a>
 </p>
 
-I aspire to pursue professional internships that allow me to gain real experience in the technology industry and complete my training as a Software Engineer. I am always open in working with new tech stack. Following are my current tech stack.
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
